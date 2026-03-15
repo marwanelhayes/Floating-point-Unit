@@ -1,0 +1,18 @@
+BEGIN 3:flp_interface:fast__2:work
+    UnderflowM :  1:flp_top:fast:work
+    InA :  1:flp_top:fast:work
+    InfM :  1:flp_top:fast:work
+    RoundModeE :  1:flp_top:fast:work
+    InvalidDivM :  1:flp_top:fast:work
+    busy :  1:flp_top:fast:work
+    clk :  1:flp_top:fast:work
+    OverflowM :  1:flp_top:fast:work
+    valid :  1:flp_top:fast:work
+    NaNM :  1:flp_top:fast:work
+    InB :  1:flp_top:fast:work
+    ZeroM :  1:flp_top:fast:work
+    FPUControlE :  1:flp_top:fast:work
+    FPUOutM :  1:flp_top:fast:work
+    done :  1:flp_top:fast:work
+    rst :  1:flp_top:fast:work
+END 
